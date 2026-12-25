@@ -86,6 +86,14 @@ Every rule in this skill names one of these sources. Each entry says what the so
 - https://www.iso.org/standard/63500.html
 - https://www.iso.org/standard/77520.html
 
+## Names and words
+
+**[S18] Nielsen Norman Group, Match Between the System and the Real World (usability heuristic 2), Anna Kaley, 1 July 2018.** Free. Use words, phrases and concepts that users already know, not the terms of the system or the team. Never assume that users understand a word the way you do. Unknown words make people look elsewhere or give up. Familiar words are also the words that people search for. Read on 25 Dec 2026. The article says nothing about invented names or about readers who are specialists.
+- https://www.nngroup.com/articles/match-system-real-world/
+
+**[S19] GOV.UK Service Manual, Naming your service (published 18 Oct 2016).** Free. A good name uses the words that users use, is based on search data and user research, describes the task and not the technology, and is not led by brand or marketing. Test the name before and after launch. Read on 25 Dec 2026.
+- https://www.gov.uk/service-manual/design/naming-your-service
+
 ## Checklists
 
 **[S14] Degani and Wiener, Human Factors of Flight-Deck Checklists: The Normal Checklist, NASA CR-177549 (1990).** Free. Long lists invite skipping; chunk by system; most critical items first; responses state the actual value; explicit completion call; challenge-response keeps a second check that a do-list loses.
