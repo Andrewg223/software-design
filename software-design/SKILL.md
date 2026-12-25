@@ -36,7 +36,7 @@ Do the steps in order. Each step lists what it produces. Steps 1 and 2 are the r
 ### Step 1. Name the component and its field
 
 1. Split the system into components (login, database, file storage, email, UI, and so on). Each component gets its own standard: its own standard document, or its own section in a project's standard document.
-2. For each component, write down the technical terms professionals use for it. Search under those terms, not under product names.
+2. For each component, write down the technical terms professionals use for it. Search under those terms, not under product names. Keep this list: these are the names you use from now on (hard rule 7).
 3. Search for the formal standard first, then official vendor documentation, then best-practice research, then real-world examples. Do not start from competitors or from the system you already have.
 
 Produces: a list of components with their technical terms.
@@ -145,6 +145,7 @@ Tell the owner, in plain words: the scope, what passed, what failed, the deviati
 4. No guessing: every requirement and every number traces to a source or is labelled as the team's own decision.
 5. Verification and validation are two separate activities [S1] [S2].
 6. A standard document is a living document: it changes after every incident [S11].
+7. No invented names. For everything you name, use the term that its readers already know: the user's own word on a page, in a menu, a product, a course or a message [S18] [S19], and the professional's established term in a specification, a database or code. Before you use a name, find it in real use (search data, user research, standards, well-known products) and note where. If a term is known only to professionals and users must see it, explain it in plain words the first time. The owner may choose a brand name; that is the only exception, and it is recorded as a decision. (The rule for users comes from the two sources. The same rule for specifications and code, the check for real use and the exception are the method of this skill.)
 
 ## Reference files
 
